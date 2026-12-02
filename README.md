@@ -36,6 +36,7 @@
 <img src="https://img.shields.io/badge/Google_Vertex_AI-20232A?style=for-the-badge&amp;logo=googlecloud" alt="Google Vertex AI" width="323">
 <img src="https://img.shields.io/badge/LM_Studio-20232A?style=for-the-badge&amp;logo=lmstudio" alt="LM Studio" width="220">
 <img src="./assets/badges/unsloth-clear.svg" alt="Unsloth" width="215">
+<img src="https://img.shields.io/badge/Open_Models-20232A?style=for-the-badge&amp;logo=huggingface" alt="Open Models" width="258">
 </p>
 
 ```txt
