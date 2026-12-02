@@ -18,6 +18,8 @@
 ![Node.js](https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&logo=node.js)
 ![Java](https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=openjdk)
 ![.NET](https://img.shields.io/badge/.NET-20232A?style=for-the-badge&logo=dotnet)
+![Python](https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python)
+![Rust](https://img.shields.io/badge/Rust-20232A?style=for-the-badge&logo=rust)
 ![Next.js](https://img.shields.io/badge/Next.js-20232A?style=for-the-badge&logo=next.js)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-20232A?style=for-the-badge&logo=googlecloud)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=for-the-badge&logo=githubactions)
