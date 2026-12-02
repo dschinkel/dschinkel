@@ -13,6 +13,7 @@
 
 ## Tech Stack
 
+<p>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react" alt="React" height="40">
 <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&amp;logo=typescript" alt="TypeScript" height="40">
 <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&amp;logo=node.js" alt="Node.js" height="40">
@@ -35,6 +36,7 @@
 <img src="https://img.shields.io/badge/Google_Vertex_AI-20232A?style=for-the-badge&amp;logo=googlecloud" alt="Google Vertex AI" height="40">
 <img src="https://img.shields.io/badge/LM_Studio-20232A?style=for-the-badge&amp;logo=lmstudio" alt="LM Studio" height="40">
 <img src="./assets/badges/unsloth.svg" alt="Unsloth" height="40">
+</p>
 
 ```txt
 Open to Work
