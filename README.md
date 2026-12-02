@@ -18,7 +18,7 @@
 <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&amp;logo=typescript" alt="TypeScript" width="172">
 <img src="https://img.shields.io/badge/Node.js-20232A?style=for-the-badge&amp;logo=node.js" alt="Node.js" width="137">
 <img src="https://img.shields.io/badge/Java-20232A?style=for-the-badge&amp;logo=openjdk" alt="Java" width="104">
-<img src="https://img.shields.io/badge/.NET-20232A?style=for-the-badge&amp;logo=dotnet" alt=".NET" width="100">
+<img src="https://img.shields.io/badge/.NET-20232A?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMSAyMSI%2BPHBhdGggZmlsbD0iI0YyNTAyMiIgZD0iTTAgMGgxMHYxMEgweiIvPjxwYXRoIGZpbGw9IiM3RkJBMDAiIGQ9Ik0xMSAwaDEwdjEwSDExeiIvPjxwYXRoIGZpbGw9IiMwMEE0RUYiIGQ9Ik0wIDExaDEwdjEwSDB6Ii8%2BPHBhdGggZmlsbD0iI0ZGQjkwMCIgZD0iTTExIDExaDEwdjEwSDExeiIvPjwvc3ZnPg%3D%3D" alt=".NET" width="100">
 <img src="https://img.shields.io/badge/Python-20232A?style=for-the-badge&amp;logo=python" alt="Python" width="132">
 <img src="https://img.shields.io/badge/Jupyter_Notebooks-20232A?style=for-the-badge&amp;logo=jupyter" alt="Jupyter Notebooks" width="256">
 <img src="https://img.shields.io/badge/Rust-20232A?style=for-the-badge&amp;logo=rust" alt="Rust" width="106">
