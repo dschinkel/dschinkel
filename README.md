@@ -25,6 +25,9 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=for-the-badge&logo=githubactions)
 ![TDD](https://img.shields.io/badge/TDD-20232A?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-20232A?style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-20232A?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-20232A?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-20232A?style=for-the-badge)
 
 ```txt
 Open to Work
