@@ -22,6 +22,7 @@
 ![Rust](https://img.shields.io/badge/Rust-20232A?style=for-the-badge&logo=rust)
 ![Next.js](https://img.shields.io/badge/Next.js-20232A?style=for-the-badge&logo=next.js)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-20232A?style=for-the-badge&logo=googlecloud)
+![AWS](https://img.shields.io/badge/AWS-20232A?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-20232A?style=for-the-badge&logo=githubactions)
 ![TDD](https://img.shields.io/badge/TDD-20232A?style=for-the-badge)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-20232A?style=for-the-badge)
