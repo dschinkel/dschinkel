@@ -31,7 +31,7 @@
 ![Codex](https://img.shields.io/badge/Codex-20232A?style=for-the-badge)
 ![Antigravity](https://img.shields.io/badge/Antigravity-20232A?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OpenAI-20232A?style=for-the-badge)
-![Google Vertex](https://img.shields.io/badge/Google_Vertex-20232A?style=for-the-badge)
+![Google Vertex AI](https://img.shields.io/badge/Google_Vertex_AI-20232A?style=for-the-badge)
 
 ```txt
 Open to Work
